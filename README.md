@@ -17,7 +17,7 @@ what you get: your LangGraph run is recorded as an AER-1 receipt: every node and
 full guide: https://zambo.dev/langgraph-handoff-receipts/
 
 ---
-next step: add zambo to your ai in one url, no key, no account: https://zambo.dev/add/?ref=zambo-template-langgraph
+next step: add zambo to your ai in one url and start the 72-hour free trial, no card, no account: https://zambo.dev/add/?ref=zambo-template-langgraph
 got a receipt link from someone? check it in seconds: https://zambo.dev/verify/
 every call returns a receipt. a receipt proves the saved bytes are unchanged. it does not prove the answer is right.
 
