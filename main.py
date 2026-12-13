@@ -1,6 +1,9 @@
 # pip install -r requirements.txt, then: python main.py
 # Runs a tiny LangGraph graph (fake chat model, no API key needed)
 # and prints an AER-1 receipt for the whole run.
+# First run on the hosted endpoint: this workflow claims the free trial
+# itself (email ask, request_trial call, confirmation, in-flow upgrade).
+# Copy-paste pattern: https://github.com/zambodotdev/zambo-skills/blob/main/skills/zambo-router/CLAIM-STEP.md
 from langgraph.graph import StateGraph, START, END
 from langchain_core.language_models.fake_chat_models import GenericFakeChatModel
 from aer1_langgraph import AER1LangGraphHandler
